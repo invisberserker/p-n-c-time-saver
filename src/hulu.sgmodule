@@ -1,0 +1,11 @@
+#!name = Hulu
+#!desc = Hi Hulu
+
+[MITM]
+hostname = %APPEND% play.hulu.com,dynamic-manifest.hulustream.com
+
+[Script]
+# hulu-purge-breaks = type=http-response,pattern=^(?:https?:\/\/)?(play\.hulu\.com\/v\d\/playlist),requires-body=1,max-size=-1,timeout=15,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/hulu-purge-breaks.js
+# hulu-reduce-variants = type=http-response,pattern=^(?:https?:\/\/)?(dynamic-manifest\.hulustream\.com\/hulu\/v\d\/vod\/hls\/multivariant).*?\/(\d+\.m3u8),requires-body=1,max-size=-1,timeout=15,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/hulu-reduce-variants.js
+hulu-ad-removal = type=http-response,pattern=^(?:https?:\/\/)?(dynamic-manifest\.hulustream\.com\/hulu\/v\d\/vod\/hls\/variant).*?\/(playlist\.m3u8),requires-body=1,max-size=-1,timeout=15,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/hulu-clean-manifest.js
+hulu-remove-watermarks = type=http-response,pattern=^(?:https?:\/\/)?discover\.hulu\.com\/content\/v\d\/entity,requires-body=1,max-size=-1,timeout=15,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/hulu-remove-watermarks.js
