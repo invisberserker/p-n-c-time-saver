@@ -9,5 +9,5 @@ URL-REGEX,^https?:\/\/.*?\.amazonaws\.com\/v\d\/tracking\/.*\/peacock,REJECT
 URL-REGEX,^https?:\/\/.*?\.peacocktv\.com\/.*\/v\d\/tracking\/.*\/peacock,REJECT
 
 [Script]
-peacock-ad-removal_1 = type=http-response,pattern=^(?:https?:\/\/)?(.*?\.amazonaws\.com\/v\d\/manifest\/).*?\/(\d+\.m3u8)$,requires-body=1,max-size=-1,timeout=10,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/peacock.js
-peacock-ad-removal_2 = type=http-response,pattern=^(?:https?:\/\/)?(.*?\.peacocktv\.com\/.*\/v\d\/manifest\/).*?\/(\d+\.m3u8)$,requires-body=1,max-size=-1,timeout=10,script-path=http://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/dist/peacock.js
+peacock-ad-removal_1 = type=http-response,pattern=^(?:https?:\/\/)?(.*?\.amazonaws\.com\/v\d\/manifest\/).*?\/(\d+\.m3u8)$,requires-body=1,max-size=-1,timeout=10,script-path=https://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/refs/heads/master/dist/peacock.js
+peacock-ad-removal_2 = type=http-response,pattern=^(?:https?:\/\/)?(.*?\.peacocktv\.com\/.*\/v\d\/manifest\/).*?\/(\d+\.m3u8)$,requires-body=1,max-size=-1,timeout=10,script-path=https://raw.githubusercontent.com/invisberserker/p-n-c-time-saver/refs/heads/master/dist/peacock.js
